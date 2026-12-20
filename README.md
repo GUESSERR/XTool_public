@@ -1,13 +1,13 @@
 # XTool
 
-当前版本：**v0.1.6**  
+当前版本：**v0.1.7**  
 [Release 下载页](https://github.com/GUESSERR/XTool_public/releases/latest)
 Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包和插件包，不包含源代码。
 
 ## 下载软件
 
 - **[下载最新安装包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/XTool_Setup.exe)**
-- 发布时间：2026-12-20 21:14
+- 发布时间：2026-12-20 21:24
 - 安装包已内置：视频、图片、截图 插件（其他插件可按需下载）
 - 本仓库始终保留最新版本，更新时会直接覆盖安装包与插件包
 
@@ -25,8 +25,6 @@ Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包
 | 图片 | 图片查看、缩放、裁剪与标注 | [图片插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/image.zip) |
 | 视频 | 视频播放、全屏、剪辑导出与目录连播 | [视频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/video.zip) |
 | 截图 | 截图、标注、选区与全局快捷键 | [截图插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/shot.zip) |
-| 音频 | 音频播放、音源与可视化 | [音频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/audio.zip) |
-| 输入法 | 拼音输入法安装、个人词频与配置 | [输入法插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/ime.zip) |
 | 工具 | 常用辅助工具 | [工具插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/tools.zip) |
 | 压缩包 | 压缩/解压与压缩包管理 | [压缩包插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/archive.zip) |
 | 后缀修复 | 文件后缀识别与修复 | [后缀修复插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/filefix.zip) |
@@ -39,5 +37,4 @@ Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包
 | 下载 | 下载任务管理 | [下载插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/download.zip) |
 | 日志 | 日志查看 | [日志插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/logs.zip) |
 
-> 拼音输入法插件包已内置输入法运行库；下载部署并在插件内注册后，使用 XTool 拼音输入时才会在本机记录个人词频，重复选择的候选会自动前移。
 > 下载的插件包请只从本仓库或可信来源获取。插件以当前用户权限运行。
