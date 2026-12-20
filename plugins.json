@@ -35,7 +35,7 @@
         "id":  "ime",
         "name":  "输入法",
         "icon":  "🟢",
-        "description":  "拼音输入法安装与配置",
+        "description":  "拼音输入法安装、个人词频与配置",
         "version":  "0.1.0",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/ime.zip"
     },
