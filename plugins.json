@@ -4,7 +4,7 @@
         "name":  "图片",
         "icon":  "📷",
         "description":  "图片查看、缩放、裁剪与标注",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/image.zip"
     },
     {
@@ -12,7 +12,7 @@
         "name":  "视频",
         "icon":  "🎬",
         "description":  "视频播放、全屏、剪辑导出与目录连播",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/video.zip"
     },
     {
@@ -20,7 +20,7 @@
         "name":  "截图",
         "icon":  "✂",
         "description":  "截图、标注、选区与全局快捷键",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/shot.zip"
     },
     {
@@ -28,7 +28,7 @@
         "name":  "工具",
         "icon":  "🧰",
         "description":  "常用辅助工具",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/tools.zip"
     },
     {
@@ -36,7 +36,7 @@
         "name":  "压缩包",
         "icon":  "🗜",
         "description":  "压缩/解压与压缩包管理",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/archive.zip"
     },
     {
@@ -44,7 +44,7 @@
         "name":  "后缀修复",
         "icon":  "🩹",
         "description":  "文件后缀识别与修复",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/filefix.zip"
     },
     {
@@ -52,7 +52,7 @@
         "name":  "系统",
         "icon":  "📊",
         "description":  "系统相关工具集合",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/system.zip"
     },
     {
@@ -60,7 +60,7 @@
         "name":  "开发环境",
         "icon":  "💻",
         "description":  "开发环境安装与管理",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/devenv.zip"
     },
     {
@@ -68,7 +68,7 @@
         "name":  "清理",
         "icon":  "🧹",
         "description":  "系统与应用清理",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clean.zip"
     },
     {
@@ -76,7 +76,7 @@
         "name":  "卸载",
         "icon":  "🗑",
         "description":  "软件卸载",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/uninstall.zip"
     },
     {
@@ -84,7 +84,7 @@
         "name":  "录屏",
         "icon":  "🎥",
         "description":  "录屏与录制列表",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/record.zip"
     },
     {
@@ -92,7 +92,7 @@
         "name":  "搜索",
         "icon":  "🔍",
         "description":  "全局搜索与文件索引",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/search.zip"
     },
     {
@@ -100,7 +100,7 @@
         "name":  "下载",
         "icon":  "⬇",
         "description":  "下载任务管理",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/download.zip"
     },
     {
@@ -108,7 +108,7 @@
         "name":  "日志",
         "icon":  "📜",
         "description":  "日志查看",
-        "version":  "0.1.15",
+        "version":  "0.1.16",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/logs.zip"
     }
 ]
