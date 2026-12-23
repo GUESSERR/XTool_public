@@ -1,13 +1,13 @@
 # XTool
 
-当前版本：**v0.1.27**  
+当前版本：**v0.1.28**  
 [Release 下载页](https://github.com/GUESSERR/XTool_public/releases/latest)
 Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包和插件包，不包含源代码。
 
 ## 下载软件
 
 - **[下载最新安装包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/XTool_Setup.exe)**
-- 发布时间：2026-12-22 07:35
+- 发布时间：2026-12-23 14:30
 - 安装包已内置：视频、图片、截图 插件（其他插件可按需下载）
 - 本仓库始终保留最新版本，更新时会直接覆盖安装包与插件包
 
@@ -36,5 +36,19 @@ Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包
 | 搜索 | 全局搜索与文件索引 | [搜索插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/search.zip) |
 | 下载 | 下载任务管理 | [下载插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/download.zip) |
 | 日志 | 日志查看 | [日志插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/logs.zip) |
+| 音频 | 仅本地音频播放、歌词与频谱效果 | [音频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/audio.zip) |
+| 文本工具箱 | 文本格式化、Base64、URL 编解码、去重排序 | [文本工具箱插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/text.zip) |
+| 哈希校验 | MD5/SHA1/SHA256/CRC32 校验 | [哈希校验插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/hash.zip) |
+| 重复文件 | 重复文件查找与清理 | [重复文件插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/dup.zip) |
+| 批量重命名 | 批量重命名与预览 | [批量重命名插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/rename.zip) |
+| 磁盘分析 | 磁盘空间分析 | [磁盘分析插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/disk.zip) |
+| 网络工具箱 | DNS、端口、Ping、公网 IP | [网络工具箱插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/net.zip) |
+| 取色器 | 屏幕取色与调色板 | [取色器插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/color.zip) |
+| 剪贴板历史 | 剪贴板历史记录与搜索 | [剪贴板历史插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clip.zip) |
+| 批量图片 | 批量图片压缩与尺寸调整 | [批量图片插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/imgbatch.zip) |
+| 字幕工具 | 字幕时间轴偏移与 SRT/VTT 转换 | [字幕工具插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/subtitle.zip) |
+| Markdown | Markdown 编辑预览与统计 | [Markdown插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/markdown.zip) |
+| 快捷启动 | 自定义快捷启动项 | [快捷启动插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/launcher.zip) |
+| 备份同步 | 目录备份与镜像同步 | [备份同步插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/backup.zip) |
 
 > 下载的插件包请只从本仓库或可信来源获取。插件以当前用户权限运行。
