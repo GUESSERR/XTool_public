@@ -1,13 +1,13 @@
 # XTool
 
-当前版本：**v0.1.30**  
+当前版本：**v0.1.31**  
 [Release 下载页](https://github.com/GUESSERR/XTool_public/releases/latest)
 Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包和插件包，不包含源代码。
 
 ## 下载软件
 
 - **[下载最新安装包](https://github.com/GUESSERR/XTool_public/releases/latest/download/XTool_Setup.exe)**
-- 发布时间：2026-12-23 15:16
+- 发布时间：2026-12-23 15:46
 - 安装包已内置全部插件（视频、图片、截图、工具、系统、音频、文本、哈希、重复文件、批量重命名、磁盘、网络、取色、剪贴板、批量图片、字幕、Markdown、快捷启动、备份等）
 - 本仓库始终保留最新版本，更新时会直接覆盖安装包与插件包
 
@@ -37,10 +37,8 @@ Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包
 | 日志 | 日志查看 | [日志插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/logs.zip) |
 | 音频 | 仅本地音频播放、歌词与频谱效果 | [音频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/audio.zip) |
 | 文本工具箱 | 文本格式化、Base64、URL 编解码、去重排序 | [文本工具箱插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/text.zip) |
-| 批量重命名 | 批量重命名与预览 | [批量重命名插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/rename.zip) |
 | 网络工具箱 | DNS、端口、Ping、公网 IP | [网络工具箱插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/net.zip) |
 | 剪贴板历史 | 剪贴板历史记录与搜索 | [剪贴板历史插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clip.zip) |
 | 快捷启动 | 自定义快捷启动项 | [快捷启动插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/launcher.zip) |
-| 备份同步 | 目录备份与镜像同步 | [备份同步插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/backup.zip) |
 
 > 下载的插件包请只从本仓库或可信来源获取。插件以当前用户权限运行。
