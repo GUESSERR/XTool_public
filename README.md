@@ -1,14 +1,14 @@
 # XTool
 
-当前版本：**v0.1.28**  
+当前版本：**v0.1.29**  
 [Release 下载页](https://github.com/GUESSERR/XTool_public/releases/latest)
 Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包和插件包，不包含源代码。
 
 ## 下载软件
 
-- **[下载最新安装包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/XTool_Setup.exe)**
-- 发布时间：2026-12-23 14:30
-- 安装包已内置：视频、图片、截图 插件（其他插件可按需下载）
+- **[下载最新安装包](https://github.com/GUESSERR/XTool_public/releases/latest/download/XTool_Setup.exe)**
+- 发布时间：2026-12-23 14:48
+- 安装包已内置全部插件（视频、图片、截图、工具、系统、音频、文本、哈希、重复文件、批量重命名、磁盘、网络、取色、剪贴板、批量图片、字幕、Markdown、快捷启动、备份等）
 - 本仓库始终保留最新版本，更新时会直接覆盖安装包与插件包
 
 ## 安装与插件管理
