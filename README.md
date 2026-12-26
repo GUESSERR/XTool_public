@@ -1,13 +1,13 @@
 # XTool
 
-当前版本：**v0.1.35**  
+当前版本：**v0.1.43**  
 [Release 下载页](https://github.com/GUESSERR/XTool_public/releases/latest)
 Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包和插件包，不包含源代码。
 
 ## 下载软件
 
 - **[下载最新安装包](https://github.com/GUESSERR/XTool_public/releases/latest/download/XTool_Setup.exe)**
-- 发布时间：2026-12-23 20:56
+- 发布时间：2026-12-26 14:26
 - 安装包已内置全部插件（视频、图片、截图、工具、系统、音频、文本、哈希、重复文件、批量重命名、磁盘、网络、取色、剪贴板、批量图片、字幕、Markdown、快捷启动、备份等）
 - 本仓库始终保留最新版本，更新时会直接覆盖安装包与插件包
 
@@ -20,22 +20,22 @@ Windows 插件式桌面工具集。本仓库只提供可直接运行的安装包
 
 ## 插件下载
 
-| 插件 | 说明 | 下载链接 |
-| --- | --- | --- |
-| 图片 | 图片查看、缩放、裁剪与标注 | [图片插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/image.zip) |
-| 视频 | 视频播放、全屏、剪辑导出与目录连播 | [视频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/video.zip) |
-| 截图 | 截图、标注、选区与全局快捷键 | [截图插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/shot.zip) |
-| 工具 | 常用辅助工具 | [工具插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/tools.zip) |
-| 压缩包 | 压缩/解压与压缩包管理 | [压缩包插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/archive.zip) |
-| 系统 | 系统相关工具集合 | [系统插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/system.zip) |
-| 开发环境 | 开发环境安装与管理 | [开发环境插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/devenv.zip) |
-| 清理 | 系统与应用清理 | [清理插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clean.zip) |
-| 卸载 | 软件卸载 | [卸载插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/uninstall.zip) |
-| 录屏 | 录屏与录制列表 | [录屏插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/record.zip) |
-| 搜索 | 全局搜索与文件索引 | [搜索插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/search.zip) |
-| 下载 | 下载任务管理 | [下载插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/download.zip) |
-| 日志 | 日志查看 | [日志插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/logs.zip) |
-| 音频 | 仅本地音频播放、歌词与频谱效果 | [音频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/audio.zip) |
-| 剪贴板历史 | 剪贴板历史记录与搜索 | [剪贴板历史插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clip.zip) |
+| 插件 | 版本 | 说明 | 下载链接 |
+| --- | --- | --- | --- |
+| 图片 | v0.1.36 | 图片查看、缩放、裁剪与标注 | [图片插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/image.zip) |
+| 视频 | v0.1.36 | 视频播放、全屏、剪辑导出与目录连播 | [视频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/video.zip) |
+| 截图 | v0.1.37 | 截图、标注、选区与全局快捷键 | [截图插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/shot.zip) |
+| 工具 | v0.1.36 | 常用辅助工具 | [工具插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/tools.zip) |
+| 压缩包 | v0.1.36 | 压缩/解压与压缩包管理 | [压缩包插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/archive.zip) |
+| 系统 | v0.1.40 | 系统相关工具集合 | [系统插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/system.zip) |
+| 开发环境 | v0.1.36 | 开发环境安装与管理 | [开发环境插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/devenv.zip) |
+| 清理 | v0.1.36 | 系统与应用清理 | [清理插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clean.zip) |
+| 卸载 | v0.1.36 | 软件卸载 | [卸载插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/uninstall.zip) |
+| 录屏 | v0.1.36 | 录屏与录制列表 | [录屏插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/record.zip) |
+| 搜索 | v0.1.38 | 全局搜索与文件索引 | [搜索插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/search.zip) |
+| 下载 | v0.1.36 | 下载任务管理 | [下载插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/download.zip) |
+| 日志 | v0.1.36 | 日志查看 | [日志插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/logs.zip) |
+| 音频 | v0.1.38 | 仅本地音频播放、歌词与频谱效果 | [音频插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/audio.zip) |
+| 剪贴板历史 | v0.1.36 | 剪贴板历史记录与搜索 | [剪贴板历史插件包](https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/clip.zip) |
 
 > 下载的插件包请只从本仓库或可信来源获取。插件以当前用户权限运行。
