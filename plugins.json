@@ -4,7 +4,7 @@
         "name":  "图片",
         "icon":  "📷",
         "description":  "图片查看、缩放、裁剪与标注",
-        "version":  "0.1.36",
+        "version":  "0.1.37",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/image.zip"
     },
     {
@@ -12,7 +12,7 @@
         "name":  "视频",
         "icon":  "🎬",
         "description":  "视频播放、全屏、剪辑导出与目录连播",
-        "version":  "0.1.36",
+        "version":  "0.1.38",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/video.zip"
     },
     {
@@ -92,7 +92,7 @@
         "name":  "下载",
         "icon":  "⬇",
         "description":  "下载任务管理",
-        "version":  "0.1.36",
+        "version":  "0.1.40",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/download.zip"
     },
     {
@@ -108,7 +108,7 @@
         "name":  "音频",
         "icon":  "🎵",
         "description":  "仅本地音频播放、歌词与频谱效果",
-        "version":  "0.1.38",
+        "version":  "0.1.48",
         "url":  "https://raw.githubusercontent.com/GUESSERR/XTool_public/main/plugins/audio.zip"
     },
     {
